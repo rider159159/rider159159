@@ -1,0 +1,33 @@
+name: daily-tarot
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 台北時間 08:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-tarot
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/daily-tarot.mjs
+      - name: 有變動才 commit（作者是 github-actions[bot]，不算進個人貢獻）
+        run: |
+          if git diff --quiet; then
+            echo "沒有變動"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'chore: 今日一牌'
+          git push

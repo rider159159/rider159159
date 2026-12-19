@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="ryder's workshop：晨霧裡的林間空地">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe8e3"/><stop offset="1" stop-color="#f4efe4"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.74" cy="0.18" r="0.45">
+      <stop offset="0" stop-color="#fff4d6" stop-opacity="0.95"/><stop offset="1" stop-color="#fff4d6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1200" height="280" fill="url(#sky)"/>
+  <rect width="1200" height="280" fill="url(#sun)"/>
+  <path d="M0 190 C120 160 220 150 330 168 C450 188 540 140 660 150 C780 160 860 132 980 146 C1080 158 1150 150 1200 156 L1200 280 L0 280 Z" fill="#c6d3cb"/>
+  <ellipse cx="300" cy="182" rx="360" ry="22" fill="#ffffff" opacity="0.55" filter="url(#blur)"/>
+  <ellipse cx="950" cy="176" rx="320" ry="20" fill="#ffffff" opacity="0.5" filter="url(#blur)"/>
+  <path d="M0 214 C140 196 260 200 380 210 C500 220 620 196 760 202 C900 208 1020 194 1200 206 L1200 280 L0 280 Z" fill="#a9bcb1"/>
+  <g>
+    <path d="M325 222 C326 205.0 321 194.8 314 188 M335 222 C334 205.0 340 196.5 350 189.7 M330 222 L330 186.3" stroke="#7a6a58" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <circle cx="330.8" cy="185.1" r="12.0" fill="#c98a6a"/>
+    <circle cx="320.0" cy="174.6" r="10.3" fill="#d39b78"/>
+    <circle cx="346.7" cy="179.7" r="11.4" fill="#b97a5c"/>
+    <circle cx="332.0" cy="190.2" r="12.6" fill="#c98a6a"/>
+    <circle cx="334.9" cy="174.2" r="13.5" fill="#d39b78"/>
+    <circle cx="337.4" cy="184.8" r="14.8" fill="#b97a5c"/>
+    <circle cx="315.3" cy="177.7" r="13.7" fill="#c98a6a"/>
+    <circle cx="344.0" cy="182.3" r="13.3" fill="#d39b78"/>
+    <circle cx="329.8" cy="179.2" r="14.8" fill="#b97a5c"/>
+    <circle cx="315.8" cy="180.3" r="14.9" fill="#c98a6a"/>
+    <circle cx="325.9" cy="168.6" r="12.1" fill="#d39b78"/>
+    <circle cx="332.8" cy="174.1" r="15.2" fill="#b97a5c"/>
+    <circle cx="331.4" cy="178.1" r="10.7" fill="#c98a6a"/>
+    <circle cx="334.0" cy="189.7" r="12.4" fill="#d39b78"/>
+  </g>
+  <g>
+    <path d="M875 220 C876 205.0 871 196.0 864 190 M885 220 C884 205.0 890 197.5 900 191.5 M880 220 L880 188.5" stroke="#7a6a58" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <circle cx="870.2" cy="176.1" r="13.3" fill="#e7b9c3"/>
+    <circle cx="892.8" cy="178.8" r="14.0" fill="#f0c9d1"/>
+    <circle cx="888.5" cy="182.5" r="14.1" fill="#dca8b4"/>
+    <circle cx="870.1" cy="173.9" r="9.7" fill="#e7b9c3"/>
+    <circle cx="875.5" cy="182.1" r="12.0" fill="#f0c9d1"/>
+    <circle cx="879.8" cy="181.5" r="10.3" fill="#dca8b4"/>
+    <circle cx="876.9" cy="191.1" r="13.2" fill="#e7b9c3"/>
+    <circle cx="887.9" cy="188.7" r="9.9" fill="#f0c9d1"/>
+    <circle cx="878.3" cy="180.7" r="9.1" fill="#dca8b4"/>
+    <circle cx="882.7" cy="180.0" r="10.3" fill="#e7b9c3"/>
+    <circle cx="896.0" cy="180.6" r="10.6" fill="#f0c9d1"/>
+    <circle cx="889.7" cy="180.2" r="12.7" fill="#dca8b4"/>
+    <circle cx="884.9" cy="191.1" r="12.8" fill="#e7b9c3"/>
+    <circle cx="896.2" cy="179.6" r="10.7" fill="#f0c9d1"/>
+  </g>
+  <g>
+    <path d="M595 236 C596 205.0 591 186.4 584 174 M605 236 C604 205.0 610 189.5 620 177.1 M600 236 L600 170.89999999999998" stroke="#5f4f40" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <circle cx="597.3" cy="158.9" r="27.2" fill="#5d7c66"/>
+    <circle cx="619.3" cy="161.2" r="23.9" fill="#6c8b73"/>
+    <circle cx="619.0" cy="159.9" r="20.2" fill="#7b9a80"/>
+    <circle cx="597.4" cy="156.4" r="20.8" fill="#55745f"/>
+    <circle cx="570.5" cy="164.4" r="21.2" fill="#5d7c66"/>
+    <circle cx="604.2" cy="170.0" r="30.6" fill="#6c8b73"/>
+    <circle cx="585.9" cy="151.6" r="30.9" fill="#7b9a80"/>
+    <circle cx="632.9" cy="161.5" r="23.1" fill="#55745f"/>
+    <circle cx="602.9" cy="157.9" r="23.3" fill="#5d7c66"/>
+    <circle cx="602.9" cy="152.0" r="26.4" fill="#6c8b73"/>
+    <circle cx="590.4" cy="149.3" r="26.0" fill="#7b9a80"/>
+    <circle cx="602.2" cy="156.3" r="22.1" fill="#55745f"/>
+    <circle cx="592.7" cy="146.9" r="23.4" fill="#5d7c66"/>
+    <circle cx="584.4" cy="150.5" r="23.2" fill="#6c8b73"/>
+  </g>
+  <path d="M0 240 C200 232 400 236 600 234 C800 232 1000 238 1200 234 L1200 280 L0 280 Z" fill="#8ea596"/>
+  <ellipse cx="600" cy="236" rx="520" ry="16" fill="#ffffff" opacity="0.45" filter="url(#blur)"/>
+  <text x="40" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2" fill="#4f6358">ryder's workshop</text>
+</svg>
