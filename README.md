@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <sub><!-- TAROT-DAILY:START -->✦ 今日一牌：<b>權杖十</b>（正位） · <a href="https://tarot.rydercloud.cc/">抽一張</a><!-- TAROT-DAILY:END --> &nbsp;|&nbsp; 🌱 <a href="https://clearing.rydercloud.cc/">去林隙種棵樹</a></sub>
+  <sub><!-- TAROT-DAILY:START -->✦ 今日一牌：<b>錢幣八</b>（正位） · <a href="https://tarot.rydercloud.cc/">抽一張</a><!-- TAROT-DAILY:END --> &nbsp;|&nbsp; 🌱 <a href="https://clearing.rydercloud.cc/">去林隙種棵樹</a></sub>
 </p>
 
 | [塔羅占卜](https://tarot.rydercloud.cc/) | [林隙 Clearing](https://clearing.rydercloud.cc/) |
